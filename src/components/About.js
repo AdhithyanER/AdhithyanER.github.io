@@ -9,7 +9,7 @@ function About() {
         <div className="about-content">
           <div className="about-text">
             <p>
-              I am Adhithyan ER, an Electronics and Computer Engineering student specializing in the intersection of hardware architecture and modern web development. Currently, I serve as the Electronics Lead for the Equinox Racing team, where I architect the electrical systems and hardware integration for our BAJA SAE autonomous ATV project.
+              I am Adhithyan ER, an Electronics and Computer Engineering student specializing in the intersection of hardware architecture and modern web development. Currently, I am part of the Equinox Racing team, where I architect the electrical systems and hardware integration for our BAJA SAE autonomous ATV project.
             </p>
             <p>
               My workflow is rooted in a high-performance Linux (i3wm) environment, where I bridge the gap between low-level embedded systems—utilizing ESP32 and MicroPython—and scalable frontend interfaces built with React and Vite. Beyond engineering logic, I am a Visual Designer proficient in the Adobe Creative Suite, dedicated to crafting high-impact digital assets, photo compositions, and professional visual identities. Whether I'm developing autonomous vehicle systems for competition or designing seamless full-stack applications, my goal is to build technically rigorous products that deliver a professional experience.
