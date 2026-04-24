@@ -24,7 +24,7 @@
 .nav-icon-btn {
   background: transparent;
   border: none;
-  color: #b0b0b0; /* Light gray/muted */
+  color: #b0b0b0;
   width: 44px;
   height: 44px;
   border-radius: 50%;
@@ -34,6 +34,12 @@
   cursor: pointer;
   transition: all 0.3s ease;
   position: relative;
+  /* Remove blue tap highlight on mobile */
+  -webkit-tap-highlight-color: transparent;
+  outline: none;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
 }
 
 .nav-icon-btn svg {

@@ -31,7 +31,7 @@ function Home({ setActiveSection }) {
           <h2 className="name">ADHITHYAN ER</h2>
           <p className="title">Electronics and Computer Engineer</p>
           <p className="description">
-            I am an Electronics and Computer Engineering student with a passion for bridging the gap between physical hardware and digital interfaces. Whether I'm architecting IoT systems with ESP32, I focus on creating seamless, efficient, and user-centric solutions. I thrive at the intersection of logic and design.
+            I am an Electronics and Computer Engineering student with a passion for bridging the gap between physical hardware and digital interfaces. From architecting IoT systems with ESP32 to designing intuitive digital interfaces, I focus on creating seamless, efficient, and user-centric solutions. I thrive at the intersection of logic and design.
           </p>
           <div className="cta-buttons">
             <button className="btn btn-primary" onClick={handleViewWorkClick}>View My Work</button>
@@ -85,9 +85,7 @@ function Home({ setActiveSection }) {
         </div>
       </div>
 
-      <div className="scroll-indicator">
-        <span>↓</span>
-      </div>
+
     </section>
   );
 }

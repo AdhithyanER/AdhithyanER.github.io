@@ -5,9 +5,9 @@ function Projects() {
   const projects = [
     {
       id: 1,
-      title: 'Autonomous ATV Electronics',
-      description: 'Designing the core electrical architecture and wiring harnesses for a competition-grade autonomous vehicle. Implementing hardware-in-the-loop systems to ensure reliable sensor communication and power distribution under extreme conditions.',
-      tags: ['Embedded Systems', 'Hardware Design', 'C++', 'System Integration'],
+      title: 'BAJA SAE — Autonomous ATV Control Systems',
+      description: 'Designing and implementing advanced control electronics for a BAJA SAE autonomous ATV. Focused on custom PCB fabrication, sensor integration, and robust hardware testing for extreme off-road performance.',
+      tags: ['PCB Design', 'Circuit Testing', 'Hardware Build', 'Embedded Systems'],
       image: '/images/atv.png'
     },
     {

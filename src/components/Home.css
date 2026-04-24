@@ -289,40 +289,93 @@
     min-height: 400px;
   }
 
-  .profile-photo {
-    width: 180px;
-    height: 180px;
+  .profile-card {
+    width: 280px;
   }
 }
 
 @media (max-width: 768px) {
   .home {
-    padding: 1rem;
+    padding: 1rem 0;
+  }
+
+  .home-content {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    text-align: center;
+  }
+
+  .home-text {
+    order: 2; /* Text below the card on mobile */
+  }
+
+  .home-visual {
+    order: 1;
+    min-height: unset;
+    justify-content: center;
   }
 
   .name {
-    font-size: 2rem;
-    line-height: 1.2;
+    font-size: 2.4rem;
+    line-height: 1.15;
   }
 
   .title {
-    font-size: 1.2rem;
+    font-size: 1.1rem;
+  }
+
+  .description {
+    font-size: 0.95rem;
+    max-width: 100%;
   }
 
   .cta-buttons {
-    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
   }
 
   .btn {
     width: 100%;
+    max-width: 280px;
+    text-align: center;
   }
 
-  .profile-photo {
-    width: 160px;
-    height: 160px;
+  .profile-card {
+    width: 260px;
+    max-width: 80vw;
+  }
+
+  .profile-card-image {
+    height: 240px;
+    aspect-ratio: unset;
+  }
+
+  .profile-card-name {
+    font-size: 1.4rem;
   }
 
   .profile-container {
     gap: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .name {
+    font-size: 2rem;
+  }
+
+  .greeting {
+    font-size: 1.1rem;
+  }
+
+  .profile-card {
+    width: 240px;
+    max-width: 85vw;
+  }
+
+  .profile-card-image {
+    height: 220px;
+    aspect-ratio: unset;
   }
 }

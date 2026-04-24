@@ -10,7 +10,7 @@ function WorkExperience() {
       period: 'Current, 2026',
       description: '',
       achievements: [
-        <><strong style={{color: '#c4b5fd'}}>Circuit Design:</strong> Architecting custom PCB layouts and integrating high-performance ECU for autonomous vehicle control.</>,
+        <><strong style={{color: '#c4b5fd'}}>Circuit Design:</strong> Architecting custom PCB layouts and integrating a high-performance ECU for autonomous vehicle control.</>,
         <><strong style={{color: '#c4b5fd'}}>Prototyping:</strong> Developing and validating robust hardware systems and wiring harnesses for extreme off-road performance.</>
       ]
     }
