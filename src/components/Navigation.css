@@ -1,0 +1,94 @@
+.floating-nav-wrapper {
+  position: fixed;
+  top: 24px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  z-index: 1000;
+  pointer-events: none; /* Allows clicking through wrapper to elements beneath */
+}
+
+.floating-navbar {
+  background: rgba(26, 15, 46, 0.85); /* Deep purple background */
+  padding: 8px 12px;
+  border-radius: 40px;
+  display: flex;
+  gap: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3), 0 0 15px rgba(139, 92, 246, 0.1);
+  pointer-events: auto; /* Re-enable clicks for the nav itself */
+  border: 1px solid rgba(139, 92, 246, 0.2); /* Purple border */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.nav-icon-btn {
+  background: transparent;
+  border: none;
+  color: #b0b0b0; /* Light gray/muted */
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.nav-icon-btn svg {
+  width: 20px;
+  height: 20px;
+  transition: transform 0.2s ease;
+}
+
+.nav-icon-btn:hover {
+  color: #c4b5fd; /* Lighter purple on hover */
+  background: rgba(139, 92, 246, 0.15); /* Purple tint */
+}
+
+.nav-icon-btn:hover svg {
+  transform: translateY(-2px);
+}
+
+.nav-icon-btn.active {
+  color: #ffffff; /* White icon for active */
+  background: rgba(139, 92, 246, 0.35); /* Stronger purple for active */
+  box-shadow: 0 0 10px rgba(139, 92, 246, 0.2);
+}
+
+/* Tooltip on hover */
+.nav-icon-btn::after {
+  content: attr(title);
+  position: absolute;
+  bottom: -40px;
+  background: rgba(26, 15, 46, 0.95);
+  color: #e0e0e0;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  transform: translateY(-5px);
+  white-space: nowrap;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  border: 1px solid rgba(139, 92, 246, 0.3);
+}
+
+.nav-icon-btn:hover::after {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .floating-nav-wrapper {
+    top: auto;
+    bottom: 24px; /* Move to bottom on mobile for better reachability */
+  }
+
+  .nav-icon-btn::after {
+    display: none; /* Hide tooltips on mobile */
+  }
+}

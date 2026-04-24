@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@900&display=swap');
+
+.contact {
+  padding: 8rem 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* The pulse text animation remains on the text container */
+.contact-huge-text {
+  text-align: center;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-weight: 900;
+  font-size: 12vw;
+  line-height: 0.85;
+  letter-spacing: -0.04em;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 4rem;
+  /* Slight constant pulse once it's visible */
+  animation: pulseText 4s ease-in-out infinite alternate;
+}
+
+@keyframes pulseText {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.02); }
+}
+
+.text-line {
+  display: block;
+  opacity: 0;
+  transform: translateY(80px);
+  transition: opacity 1s cubic-bezier(0.22, 1, 0.36, 1), transform 1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.text-line.white-text {
+  color: #ffffff;
+}
+
+.text-line.grey-text {
+  color: rgba(255, 255, 255, 0.15);
+}
+
+/* Staggered animation triggers when the wrapper gets .fade-in-visible */
+.contact.fade-in-visible .text-line.white-text {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.1s;
+}
+
+.contact.fade-in-visible .text-line.grey-text {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.4s;
+}
+
+.contact-footer-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 1s cubic-bezier(0.22, 1, 0.36, 1), transform 1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.contact.fade-in-visible .contact-footer-info {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.7s; 
+}
+
+.contact-email {
+  font-size: 1.5rem;
+  color: #a78bfa;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+  font-family: system-ui, sans-serif;
+}
+
+.contact-email:hover {
+  color: #c4b5fd;
+}
+
+.contact-phone,
+.contact-location {
+  color: #b0b0b0;
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+.contact-location {
+  font-size: 1rem;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 1024px) {
+  .contact-huge-text {
+    font-size: 14vw;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-huge-text {
+    font-size: 16vw;
+    letter-spacing: -2px;
+  }
+  
+  .contact-email {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-huge-text {
+    font-size: 20vw;
+  }
+}
