@@ -5,7 +5,7 @@ function Projects() {
   const projects = [
     {
       id: 1,
-      title: 'BAJA SAE — Autonomous ATV Control Systems',
+      title: 'Autonomous ATV — BAJA SAE',
       description: 'Designing and implementing advanced control electronics for a BAJA SAE autonomous ATV. Focused on custom PCB fabrication, sensor integration, and robust hardware testing for extreme off-road performance.',
       tags: ['PCB Design', 'Circuit Testing', 'Hardware Build', 'Embedded Systems'],
       image: '/images/atv.png'
@@ -29,7 +29,7 @@ function Projects() {
   return (
     <section className="projects">
       <div className="projects-container">
-        <h2 className="section-title">Featured Projects</h2>
+        <h2 className="section-title">Autonomous ATV & Featured Projects</h2>
         <div className="projects-grid">
           {projects.map((project) => (
             <div key={project.id} className="project-card">
